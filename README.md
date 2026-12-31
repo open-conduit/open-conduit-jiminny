@@ -70,3 +70,5 @@ The package needs an Open Conduit host whose protocol includes reconcile-first i
 ## Development
 
 `make check` runs the tests, builds the package, certifies it against the Open Conduit host the module is pinned to, and checks the example config. CI runs the same.
+
+Made by [Intellicution](https://intellicution.com/).
